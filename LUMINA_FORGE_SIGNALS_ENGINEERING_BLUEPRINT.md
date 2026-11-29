@@ -378,7 +378,7 @@ The W3C Web Audio API 1.1 Working Draft dated 22 September 2026 defines browser-
 
 **Architectural implication:** keep browser audio I/O at the adapter boundary. A numerical teaching engine should remain testable without microphone access, speakers, or a real-time audio callback.
 
-Specification: https://www.w3.org/TR/2026/WD-webaudio-1.1-20260922/
+Specification: https://www.w3.org/TR/webaudio/
 
 ---
 
